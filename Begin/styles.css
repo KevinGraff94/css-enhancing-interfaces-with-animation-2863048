@@ -71,3 +71,23 @@ h2 {
   opacity: 0;
 }
 /* Hover animations */
+.robot:hover img{
+  transform: scale(10);
+  opacity: 0;
+}
+
+.robot:hover .mask{
+  opacity: 1;
+}
+
+.robot:hover h2,
+.robot:hover .shop {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/*link animation on hover*/
+.shop:hover{
+  background: white;
+  color: #333;
+}
